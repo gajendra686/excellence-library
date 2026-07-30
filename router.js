@@ -1,0 +1,1 @@
+const Router=(()=>{let current='dashboard';const go=async page=>{current=page;document.querySelectorAll('[data-route]').forEach(x=>x.classList.toggle('active',x.dataset.route===page));document.querySelector('#pageTitle').textContent=page[0].toUpperCase()+page.slice(1);return window.Pages[page]?.()};return{go,current:()=>current}})();

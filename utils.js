@@ -1,0 +1,1 @@
+const Utils={escape:v=>String(v??'').replace(/[&<>'"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[x])),money:v=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(Number(v)||0),date:v=>v?new Date(v).toLocaleDateString('en-IN'):'' ,id:()=>crypto.randomUUID?.()||Date.now().toString(36)};

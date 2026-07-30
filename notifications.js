@@ -1,0 +1,1 @@
+Pages=window.Pages||{};Pages.notifications=async()=>{UI.loading(true);try{let n=await Api.get('notifications');UI.page(`<section class="panel"><h2>Notifications</h2>${UI.rows(n,x=>`<b>${Utils.escape(x.type)}</b><span>${Utils.escape(x.message)}</span>`)}</section>`)}catch(e){UI.error(e)}finally{UI.loading(false)}};
